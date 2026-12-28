@@ -73,7 +73,7 @@ source ~/.cargo/env
 cd /root/workspace/echo-mobile
 cargo tauri android build --debug --apk --target aarch64--1
 
-鸣谢
+## 鸣谢
 
 · hoowhoami/EchoMusic — 本项目所基于的原始桌面端源码（Electron + Vue 3），感谢原作者的开源与工作。
 · bileizhen/CurrentMusicX — 在音源接口与移动端设计思路上的重要参考。
