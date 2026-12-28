@@ -71,4 +71,7 @@ export PATH="$JAVA_HOME/bin:$PATH"
 source ~/.cargo/env
 
 cd /root/workspace/echo-mobile
-cargo tauri android build --debug --apk --target aarch64 --ci                                                                            ## 鸣谢                                                                                       [hoowhoami/EchoMusic](https://github.com/hoowhoami/EchoMusic) 
+cargo tauri android build --debug --apk --target aarch64 --ci
+                                                                            ## 鸣谢
+                                                                                        [hoowhoami/EchoMusic]
+
