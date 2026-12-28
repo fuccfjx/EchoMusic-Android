@@ -1,6 +1,7 @@
 # EchoMusic Android（Rust 内核移植骨架）
 
 基于 [hoowhoami/EchoMusic](https://github.com/hoowhoami/EchoMusic) v2.3.4-beta.5 源码的 Android 移植工程。当前交付的是 **可安装、可启动、可验证的工程骨架**（方案 B），不是功能完整的 EchoMusic Android 客户端。
+最低支持Android8.0
 
 ## 目前能做什么
 
