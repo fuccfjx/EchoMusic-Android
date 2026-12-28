@@ -1,6 +1,8 @@
 # EchoMusic Android（Rust 内核移植骨架）
 
-基于 [hoowhoami/EchoMusic](https://github.com/hoowhoami/EchoMusic) v2.3.4-beta.5 源码的 Android 移植工程。当前交付的是 **可安装、可启动、可验证的工程骨架**（方案 B），不是功能完整的 EchoMusic Android 客户端。
+**鸣谢：[hoowhoami/EchoMusic](https://github.com/hoowhoami/EchoMusic)（本项目所基于的原始桌面端源码）、[bileizhen/CurrentMusicX](https://github.com/bileizhen/CurrentMusicX)（音源接口与移动端设计思路参考），以及 Tauri、Rust Android 交叉编译工具链与相关开源社区项目。**
+
+基于 [hoowhoami/EchoMusic](https://github.com/hoowhoami/EchoMusic) v2.3.4-beta.5 源码的 Android 移植工程，并参考了 [bileizhen/CurrentMusicX](https://github.com/bileizhen/CurrentMusicX) 在音源接口与移动端设计上的思路。当前交付的是 **可安装、可启动、可验证的工程骨架**（方案 B），不是功能完整的 EchoMusic Android 客户端。
 最低支持Android8.0
 
 ## 目前能做什么
@@ -32,13 +34,13 @@
 | Rust 命令桥接 | ✅（`get_sys_info`） |
 | 前端移动端界面 | ✅（骨架版，示例曲目） |
 | 示例曲目播放 | ✅（WebView `<audio>` + 远程示例 MP3） |
-| 本地音乐库扫描 / 权限 |✅|
+| 本地音乐库扫描 / 权限 | ✅ |
 | 酷狗概念版音源接口 | ✅ |
 | 登录、搜索、推荐 | ✅ |
-| 歌词、封面| ✅ |
+| 歌词、封面 | ✅ |
 | FFmpeg / cpal 音频内核、均衡器、空间音效 | ❌ |
 | 插件系统、投屏、一起听 | ❌ |
-| Android 媒体通知 / 后台播放 / MediaSession |✅|
+| Android 媒体通知 / 后台播放 / MediaSession | ✅ |
 
 ## 后续路线
 
@@ -71,11 +73,5 @@ export PATH="$JAVA_HOME/bin:$PATH"
 source ~/.cargo/env
 
 cd /root/workspace/echo-mobile
-cargo tauri android build --debug --apk --target aarch64--1
-
-## 鸣谢
-
-· hoowhoami/EchoMusic — 本项目所基于的原始桌面端源码（Electron + Vue 3），感谢原作者的开源与工作。
-· bileizhen/CurrentMusicX — 在音源接口与移动端设计思路上的重要参考。
-· 以及 Tauri、Rust Android 交叉编译工具链与相关开源社区项目。
+cargo tauri android build --debug --apk --target aarch64 --ci
 
